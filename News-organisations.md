@@ -1,5 +1,4 @@
-# News organisations
-A list of the major newspapers and broadcasters using R, together with details of where and how they are using it.
+A list of the major newspapers, broadcasters and websites using R, together with details of where and how they are using it.
 ## The Financial Times
 ## The Economist
 The Economist have begun to add some of their data journalism projects to Github with their first [repository](https://github.com/TheEconomist/big-mac-data) being their well-known Big Mac index. In the README they provide the data and R code in the form of a Jupyter notebook.

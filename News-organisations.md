@@ -9,6 +9,17 @@ The Economist have begun to add some of their data journalism projects to Github
 The reference is very dated, but FiveThirtyEight used to do their charting in Excel, according to an [answer](https://www.reddit.com/r/IAmA/comments/166yeo/iama_blogger_for_fivethirtyeight_at_the_new_york/c7tcd29/)  Nate Silver gave on a Reddit AMA:
 > Most of the one-off charts are just done in Excel. It isn't that hard to make Excel charts look unExcellish if you take a few minutes and get away from the awful default settings. For anything more advanced, like the stuff that appears in the right-hand column at 538, I'm relying on the help of the NYT's awesome team of interactive journalists.
 
+Back in 2012, Nate Silver said in a Google Talk [interview](https://www.youtube.com/watch?feature=player_detailpage&v=mYIgSq-ZWE0#t=1124s) that he would probably make R the next tool that he learned after having used Excel and Stata for a while:
+
+> Silver: I use Stata for most stuff and Microsoft Excel. I used to try and do everything in Excel and that kind of was a bad idea. I mean Excel's not a bad program, it's a pretty good program; you can kind of think of it as like a visual programming language, but in 2008 it took like two hours to actually run the model on Excel; it was so slow. Now you can do it in about five minutes and I'm sure I could get down to a minute and a half if I were a more competent Stata programmer. But to have some kind of code is helpful.
+
+> Interviewer: What's the next thing you want to learn in this area? In the tools area?
+
+> Silver: Maybe R, but it's it's hard...
+
+> Interviewer: ...and that's a good answer...
+
+> Silver: ...yeah the switching cost is pretty high when you're used to having ... you know the 15 static commands that I know. I know how to make them do anything in ways that are probably really inefficient in some sense. It's  hard to switch, but it might be good to go to to go to R or something; that would be the one that would make the most sense.
 
 ## Alternative tools
 

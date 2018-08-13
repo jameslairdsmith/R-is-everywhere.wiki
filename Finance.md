@@ -1,0 +1,3 @@
+## Quandl
+_Quandl_ is a financial and economic data platform with a particular expertise in alternative data. They have built a number of APIs from which users consume their data, one of which is R. In 2016, their Chief Marketing Officer, Carrie Shaw, [wrote](https://blog.quandl.com/book-review-financial-analytics-r-building-laptop-laboratory-data-science?utm_source=direct&utm_medium=blog&utm_campaign=&utm_content=(homepage)) a very positive review of the book _Financial Analytics with R_ by Mark Bennett and Dirk Hugen saying:
+> All in all, we’ll be adding Financial Analytics with R to our Quandl bookshelf.

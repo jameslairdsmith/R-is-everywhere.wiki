@@ -6,6 +6,17 @@ The Economist have begun to add some of their data journalism projects to Github
 ## The BBC
 ## FiveThirtyEight
 
+In an answer to a Reddit [question](https://www.reddit.com/r/statistics/comments/2jon2b/anyone_knows_how_are_made_the_graphs_on/clflnb7/), Ritchie King, who is the FiveThirtyEight senior editor for data visualization, describes their dataviz tools, which include R:
+> We use a combination of tools:
+> 
+> We have a custom version of Chartbuilder, an open source, D3-based chart generator that was built by David Yanofsky at Quartz: https://github.com/Quartz/Chartbuilder/
+>
+> D3 and topojson.
+> 
+> ggplot. We've written a ggplot theme to get the charts looking mostly like FiveThirtyEight charts, then finish them off in illustrator.
+>
+> Illustrator. Some charts are totally hand-made, and most are touched-up or at least given some love in illustrator.
+
 The reference is very dated, but FiveThirtyEight used to do their charting in Excel, according to an [answer](https://www.reddit.com/r/IAmA/comments/166yeo/iama_blogger_for_fivethirtyeight_at_the_new_york/c7tcd29/)  Nate Silver gave on a Reddit AMA:
 > Most of the one-off charts are just done in Excel. It isn't that hard to make Excel charts look unExcellish if you take a few minutes and get away from the awful default settings. For anything more advanced, like the stuff that appears in the right-hand column at 538, I'm relying on the help of the NYT's awesome team of interactive journalists.
 
